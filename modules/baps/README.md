@@ -95,4 +95,4 @@ DOI: [10.1186/s13059-020-02090-4](https://doi.org/10.1186/s13059-020-02090-4)
 
 **fastBAPS**
 Tonkin-Hill G, Lees JA, Bentley SD, Parkhill J, Corander J. (2019). Fast hierarchical Bayesian analysis of population structure. *Wellcome Open Research* 4(69).
-DOI: [10.12688/wellcomeopenres.15061.1](https://doi.org/10.12688/wellcomeopenres.15061.1)
+DOI: [10.1093/nar/gkz361](https://doi.org/10.1093/nar/gkz361)
